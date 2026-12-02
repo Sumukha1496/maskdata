@@ -62,3 +62,14 @@ class MaskData {
 }
 
 module.exports = MaskData;
+module.exports.maskPassword = MaskData.maskPassword;
+module.exports.maskJSON2 = MaskData.maskJSON2;
+module.exports.maskPhone = MaskData.maskPhone;
+module.exports.maskEmail2 = MaskData.maskEmail2;
+module.exports.maskCard = MaskData.maskCard;
+module.exports.maskString = MaskData.maskString;
+module.exports.maskStringV2 = MaskData.maskStringV2;
+module.exports.maskUuid = MaskData.maskUuid;
+module.exports.maskJwt = MaskData.maskJwt;
+module.exports.getInnerProperty = MaskData.getInnerProperty;
+module.exports.replaceValue = MaskData.replaceValue;

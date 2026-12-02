@@ -3,7 +3,7 @@ maskdata is a Node.js module to mask various kinds of data. With the help of mas
 
 # Table of Contents
 - [Install maskdata](#install-maskdata)
-- [Version 1.3.4 Features](#release-features)
+- [Version 1.3.6 Features](#release-features)
 - [Maskdata for Typescript](#maskdata-for-typescript)
 - [How to Mask](#how-to-mask)
   - [Card number](#mask-card-number)
@@ -32,6 +32,10 @@ maskdata is a Node.js module to mask various kinds of data. With the help of mas
 <br/>
 
 # Release Features
+### Version 1.3.6
+- Bug fix: https://github.com/Sumukha1496/maskdata/issues/62
+### Version 1.3.5
+- Bug fix for: https://github.com/Sumukha1496/maskdata/issues/55
 ### Version 1.3.4
 - Dependency version upgrades
 ### Version 1.3.3
@@ -46,14 +50,6 @@ maskdata is a Node.js module to mask various kinds of data. With the help of mas
   - https://github.com/Sumukha1496/maskdata/issues/47
 - Fixed output length masking: [Mask Password](#mask-password) and [Mask String](#generic-string-masking)
   - https://github.com/Sumukha1496/maskdata/issues/46
-### Version 1.3.1
-- Removal of maskJSONFields function: https://www.npmjs.com/package/maskdata/v/1.1.10#mask-fields-in-a-json 
-- String mask version2 for generic string masking in response to the below issues: [Details](#generic-string-masking)
-  - https://github.com/Sumukha1496/maskdata/issues/17
-  - https://github.com/Sumukha1496/maskdata/issues/40
-  - https://github.com/Sumukha1496/maskdata/issues/42 
-- Supporting generic string masking(string mask V2) as part of maskJson2: [generic String masking in a JSON](#json-mask-examples)
-
 <br/>
 
 ## Maskdata for Typescript
